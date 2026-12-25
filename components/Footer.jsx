@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const cols = [
   { h: "Shop", links: [["Ankle Socks","/products/ankle-hugger/"],["Crew Socks","/products/crew-sock/"],["Wristies","/products/wristy/"],["Shop all","/socks/"],["Gift ideas","/gift-packs/"]] },
-  { h: "Help", links: [["Shipping","/help/#shipping"],["Returns","/help/#returns"],["FAQs","/help/#faq"],["Care Guide","/help/#care"],["Contact Us","mailto:orders@pandabare.me"]] },
+  { h: "Help", links: [["Shipping","/help/#shipping"],["Returns","/returns/"],["FAQs","/help/#faq"],["Care Guide","/help/#care"],["Contact Us","mailto:orders@pandabare.me"]] },
   { h: "About", links: [["Our Story","/about/"],["Why Bamboo","/about/"],["Guides & Journal","/guides/"],["Sustainability","/about/"],["Corporate","/corporate/"]] },
 ];
 
@@ -28,9 +28,9 @@ export default function Footer() {
             <p style={{ fontSize: 13.5 }}>For product and order enquiries, <a href="mailto:orders@pandabare.me" style={{ textDecoration: "underline" }}>email orders@pandabare.me</a>.</p>
           </div>
         </div>
-        <div style={{ borderTop: "1px solid rgba(26,26,26,.1)", paddingTop: 26, display: "flex", justifyContent: "space-between", fontSize: 12, color: "var(--ink-soft)" }}>
+        <div style={{ borderTop: "1px solid rgba(26,26,26,.1)", paddingTop: 26, display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12, fontSize: 12, color: "var(--ink-soft)" }}>
           <span>© 2026 PandaBare. All rights reserved.</span>
-          <span>Privacy Policy · Terms of Service</span>
+          <span><a href="/privacy/" style={{ textDecoration: "underline" }}>Privacy Policy</a> · <a href="/terms/" style={{ textDecoration: "underline" }}>Terms of Service</a></span>
         </div>
       </div>
     </footer>

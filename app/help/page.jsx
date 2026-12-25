@@ -2,6 +2,7 @@ import { pageMetadata } from "@/lib/seo.mjs";
 import Announce from "@/components/Announce";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { ConsumerLaw } from "@/components/LegalPage";
 
 export const metadata=pageMetadata({title:'Shipping, Returns & Sock Care | PandaBare',description:'PandaBare shipping, returns, fit questions and care information. A$10 Australian delivery, free on orders of A$50 or more.',path:"/help/"});
 
@@ -56,6 +57,9 @@ export default function HelpPage() {
             <h2 style={h2}>Returns: 30-day comfort guarantee</h2>
             <p style={p}>If your PandaBare socks or Wristies aren&apos;t the most comfortable things you own, let us know within 30 days of delivery and we&apos;ll sort it out.</p>
             <p style={p}>Email <a href="mailto:orders@pandabare.me" style={{ color: "var(--forest)", textDecoration: "underline" }}>orders@pandabare.me</a> with your order number and we&apos;ll take it from there.</p>
+            <p style={p}>This is on top of your rights under Australian Consumer Law.</p>
+            <ConsumerLaw />
+            <p style={p}><a href="/returns/" style={{ color: "var(--forest)", textDecoration: "underline" }}>Read the full returns information</a>.</p>
           </section>
 
           <section id="care" style={block}>

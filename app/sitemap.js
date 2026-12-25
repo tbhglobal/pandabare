@@ -15,6 +15,9 @@ const staticRoutes = [
   "corporate",
   "about",
   "help",
+  "returns",
+  "privacy",
+  "terms",
   "guides",
 ];
 
